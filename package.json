@@ -1,0 +1,28 @@
+{
+  "name": "bucket-storage-akademik",
+  "version": "1.0.0",
+  "description": "Aplikasi simulasi Bucket Storage berbasis web untuk penyimpanan dokumen akademik (UAS Cloud Computing - Universitas Pamulang).",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node scripts/seed.js",
+    "reseed": "node scripts/seed.js --force",
+    "test:vercel": "node scripts/test-vercel-local.js",
+    "assets:inline": "node scripts/build-inline-assets.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "bucket-storage",
+    "cloud-computing",
+    "express-alternative",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
+}

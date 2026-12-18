@@ -1,0 +1,263 @@
+{
+  "buckets": [
+    {
+      "name": "bucket-akademik",
+      "description": "Penyimpanan data mahasiswa",
+      "createdAt": "2026-12-18T06:15:39.511Z",
+      "folders": [
+        "Data_Mahasiswa",
+        "Data_Nilai",
+        "Kartu_Rencana_Studi",
+        "Transkrip_Nilai"
+      ],
+      "files": [
+        {
+          "id": "a565af89-3464-4845-951e-6378e9b1c0f8",
+          "name": "Data_Mahasiswa_Angkatan_2023.xlsx",
+          "folder": "Data_Mahasiswa",
+          "storedName": "Data_Mahasiswa_Angkatan_2023.xlsx",
+          "size": 5345,
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "uploadedAt": "2026-12-18T06:15:39.523Z"
+        },
+        {
+          "id": "8076915f-b762-4ce9-9bb5-ecefb8597c1a",
+          "name": "Daftar_Mahasiswa_Baru_2026.pdf",
+          "folder": "Data_Mahasiswa",
+          "storedName": "Daftar_Mahasiswa_Baru_2026.pdf",
+          "size": 1619,
+          "mime": "application/pdf",
+          "uploadedAt": "2026-12-18T06:15:39.525Z"
+        },
+        {
+          "id": "d10d5bad-20be-4ed3-a957-b3d4135355b2",
+          "name": "Rekap_Nilai_Semester_Gasal_2026.xlsx",
+          "folder": "Data_Nilai",
+          "storedName": "Rekap_Nilai_Semester_Gasal_2026.xlsx",
+          "size": 4754,
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "uploadedAt": "2026-12-18T06:15:39.526Z"
+        },
+        {
+          "id": "53f7b2bb-40fa-4e74-8035-00c91e5faf22",
+          "name": "Daftar_Nilai_Cloud_Computing.pdf",
+          "folder": "Data_Nilai",
+          "storedName": "Daftar_Nilai_Cloud_Computing.pdf",
+          "size": 1549,
+          "mime": "application/pdf",
+          "uploadedAt": "2026-12-18T06:15:39.527Z"
+        },
+        {
+          "id": "cc4f5a94-6093-4467-998a-95bd6d43364b",
+          "name": "KRS_Ahmad_Fauzan_2026.pdf",
+          "folder": "Kartu_Rencana_Studi",
+          "storedName": "KRS_Ahmad_Fauzan_2026.pdf",
+          "size": 1513,
+          "mime": "application/pdf",
+          "uploadedAt": "2026-12-18T06:15:39.529Z"
+        },
+        {
+          "id": "270b5c5a-7dac-4327-8451-19db4897ad20",
+          "name": "Transkrip_Nilai_Ahmad_Fauzan.pdf",
+          "folder": "Transkrip_Nilai",
+          "storedName": "Transkrip_Nilai_Ahmad_Fauzan.pdf",
+          "size": 1333,
+          "mime": "application/pdf",
+          "uploadedAt": "2026-12-18T06:15:39.530Z"
+        }
+      ]
+    },
+    {
+      "name": "bucket-dosen",
+      "description": "Penyimpanan data dosen",
+      "createdAt": "2026-12-18T06:15:39.530Z",
+      "folders": [
+        "Data_Dosen",
+        "RPS",
+        "Materi_Pengajaran"
+      ],
+      "files": [
+        {
+          "id": "685c8427-a23a-4c3f-a73f-6bca108c7d15",
+          "name": "Data_Dosen_Program_Studi.xlsx",
+          "folder": "Data_Dosen",
+          "storedName": "Data_Dosen_Program_Studi.xlsx",
+          "size": 5033,
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "uploadedAt": "2026-12-18T06:15:39.535Z"
+        },
+        {
+          "id": "100913a0-0029-4e71-9e47-e01b300d10d9",
+          "name": "RPS_Cloud_Computing.pdf",
+          "folder": "RPS",
+          "storedName": "RPS_Cloud_Computing.pdf",
+          "size": 1876,
+          "mime": "application/pdf",
+          "uploadedAt": "2026-12-18T06:15:39.536Z"
+        },
+        {
+          "id": "851da172-f5d4-4a55-834a-29fe661f7fe5",
+          "name": "RPS_Basis_Data.pdf",
+          "folder": "RPS",
+          "storedName": "RPS_Basis_Data.pdf",
+          "size": 1633,
+          "mime": "application/pdf",
+          "uploadedAt": "2026-12-18T06:15:39.537Z"
+        },
+        {
+          "id": "ef2cd7e1-5eae-4e8d-9f02-9cf26d9dae47",
+          "name": "Modul_Ajar_Cloud_Computing.docx",
+          "folder": "Materi_Pengajaran",
+          "storedName": "Modul_Ajar_Cloud_Computing.docx",
+          "size": 2952,
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "uploadedAt": "2026-12-18T06:15:39.539Z"
+        }
+      ]
+    },
+    {
+      "name": "bucket-materi",
+      "description": "Penyimpanan materi perkuliahan",
+      "createdAt": "2026-12-18T06:15:39.540Z",
+      "folders": [
+        "Materi_Kuliah",
+        "Slide_Presentasi",
+        "Tugas_Praktikum"
+      ],
+      "files": [
+        {
+          "id": "eb7b3141-716a-4df0-831f-0e098f0da44b",
+          "name": "Materi_Virtualisasi_dan_Cloud.pdf",
+          "folder": "Materi_Kuliah",
+          "storedName": "Materi_Virtualisasi_dan_Cloud.pdf",
+          "size": 2259,
+          "mime": "application/pdf",
+          "uploadedAt": "2026-12-18T06:15:39.544Z"
+        },
+        {
+          "id": "f2017435-39ce-4454-b580-e4c3096002ef",
+          "name": "Slide_Arsitektur_Cloud_Computing.pdf",
+          "folder": "Slide_Presentasi",
+          "storedName": "Slide_Arsitektur_Cloud_Computing.pdf",
+          "size": 1898,
+          "mime": "application/pdf",
+          "uploadedAt": "2026-12-18T06:15:39.546Z"
+        },
+        {
+          "id": "1d0b6e80-e305-475f-bfe5-1c56c99ab8e7",
+          "name": "Panduan_Praktikum_Bucket_Storage.docx",
+          "folder": "Tugas_Praktikum",
+          "storedName": "Panduan_Praktikum_Bucket_Storage.docx",
+          "size": 3143,
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "uploadedAt": "2026-12-18T06:15:39.547Z"
+        },
+        {
+          "id": "ccdd93fa-853b-4a34-b81f-692e1a550fa4",
+          "name": "Lembar_Kerja_Praktikum_2.xlsx",
+          "folder": "Tugas_Praktikum",
+          "storedName": "Lembar_Kerja_Praktikum_2.xlsx",
+          "size": 4256,
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "uploadedAt": "2026-12-18T06:15:39.548Z"
+        }
+      ]
+    },
+    {
+      "name": "bucket-administrasi",
+      "description": "Dokumen administrasi",
+      "createdAt": "2026-12-18T06:15:39.549Z",
+      "folders": [
+        "Surat_Menyurat",
+        "Data_Keuangan",
+        "Laporan_Kegiatan"
+      ],
+      "files": [
+        {
+          "id": "96acf042-3f80-4668-8c94-44c4963fa8b9",
+          "name": "Surat_Undangan_Seminar_Cloud.pdf",
+          "folder": "Surat_Menyurat",
+          "storedName": "Surat_Undangan_Seminar_Cloud.pdf",
+          "size": 1800,
+          "mime": "application/pdf",
+          "uploadedAt": "2026-12-18T06:15:39.553Z"
+        },
+        {
+          "id": "7d775160-d828-40f9-830a-19f57610a0b6",
+          "name": "Scan_Surat_Tugas.jpg",
+          "folder": "Surat_Menyurat",
+          "storedName": "Scan_Surat_Tugas.jpg",
+          "size": 60721,
+          "mime": "image/jpeg",
+          "uploadedAt": "2026-12-18T06:15:39.555Z"
+        },
+        {
+          "id": "4875b37d-45d3-47ea-9373-dd383f130dd7",
+          "name": "Laporan_Rekap_Keuangan.xlsx",
+          "folder": "Data_Keuangan",
+          "storedName": "Laporan_Rekap_Keuangan.xlsx",
+          "size": 4275,
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "uploadedAt": "2026-12-18T06:15:39.556Z"
+        },
+        {
+          "id": "7fa4a47e-90ef-4795-a635-6a12b08ce478",
+          "name": "Laporan_Kegiatan_Akademik.docx",
+          "folder": "Laporan_Kegiatan",
+          "storedName": "Laporan_Kegiatan_Akademik.docx",
+          "size": 2747,
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "uploadedAt": "2026-12-18T06:15:39.557Z"
+        }
+      ]
+    },
+    {
+      "name": "bucket-arsip",
+      "description": "Penyimpanan arsip akademik",
+      "createdAt": "2026-12-18T06:15:39.558Z",
+      "folders": [
+        "Arsip_Ujian",
+        "Arsip_Akademik",
+        "Arsip_Kelulusan"
+      ],
+      "files": [
+        {
+          "id": "fbd7ac70-cd4a-471e-96f7-26ac8f85d494",
+          "name": "Soal_UAS_Cloud_Computing.pdf",
+          "folder": "Arsip_Ujian",
+          "storedName": "Soal_UAS_Cloud_Computing.pdf",
+          "size": 2026,
+          "mime": "application/pdf",
+          "uploadedAt": "2026-12-18T06:15:39.562Z"
+        },
+        {
+          "id": "a9fa9a67-c959-4f56-a420-b309fecbeb9f",
+          "name": "Scan_Berita_Acara_Ujian.jpg",
+          "folder": "Arsip_Ujian",
+          "storedName": "Scan_Berita_Acara_Ujian.jpg",
+          "size": 63602,
+          "mime": "image/jpeg",
+          "uploadedAt": "2026-12-18T06:15:39.563Z"
+        },
+        {
+          "id": "d8308602-d1d3-4cdc-99e9-f2a2eb10253b",
+          "name": "Daftar_Yudisium_Mahasiswa.xlsx",
+          "folder": "Arsip_Kelulusan",
+          "storedName": "Daftar_Yudisium_Mahasiswa.xlsx",
+          "size": 4509,
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "uploadedAt": "2026-12-18T06:15:39.565Z"
+        },
+        {
+          "id": "aaf38a60-96c7-45f7-be7f-145fb0418db2",
+          "name": "Arsip_Laporan_Akademik.docx",
+          "folder": "Arsip_Akademik",
+          "storedName": "Arsip_Laporan_Akademik.docx",
+          "size": 2452,
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "uploadedAt": "2026-12-18T06:15:39.566Z"
+        }
+      ]
+    }
+  ]
+}

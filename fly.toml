@@ -1,0 +1,23 @@
+# Konfigurasi deploy ke Fly.io (https://fly.io) - aplikasi container
+app = "bucket-storage-akademik"
+primary_region = "sin"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  PORT = "3000"
+  HOST = "0.0.0.0"
+  DATA_DIR = "/data/db"
+  STORAGE_DIR = "/data/storage"
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[mounts]]
+  source = "bucket_storage_data"
+  destination = "/data"
